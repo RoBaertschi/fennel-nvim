@@ -180,7 +180,11 @@
   :preview true
  }
  })
-((. (require :mini.align) :setup) {})
+((. (require :mini.align) :setup) {
+                                  :modifiers {
+                                   ; "=" (lambda [steps opts] (tset opts :split_pattern "%p*=+[<>~]*"))
+                                  }
+                                  })
 ((. (require :mini.ai) :setup) { :n_lines 500 })
 ((. (require :mini.surround) :setup) {})
 (local statusline (require :mini.statusline))

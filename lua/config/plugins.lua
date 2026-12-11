@@ -173,7 +173,7 @@ local harpoon = require("harpoon")
 harpoon:setup()
 require("mini.extra").setup()
 require("mini.files").setup({windows = {preview = true}})
-require("mini.align").setup({})
+require("mini.align").setup({modifiers = {}})
 require("mini.ai").setup({n_lines = 500})
 require("mini.surround").setup({})
 local statusline = require("mini.statusline")
@@ -183,7 +183,7 @@ local function _23_()
 end
 statusline["section_location"] = _23_
 local function _24_(bufnr)
-  _G.assert((nil ~= bufnr), "Missing argument bufnr on /home/robin/.config/nvim/lua/config/plugins.fnl:194")
+  _G.assert((nil ~= bufnr), "Missing argument bufnr on /home/robin/.config/nvim/lua/config/plugins.fnl:198")
   local disable_filetype = {c = true, cpp = true}
   if disable_filetype[vim.bo[bufnr].filetype] then
     return nil
